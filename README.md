@@ -1,4 +1,4 @@
-<h1 align="left">Olá, eu sou o Lucas! 👋</h1>
+<h1 align="left">Olá, eu sou o Pedro Luckas! 👋</h1>
 
 <p align="left">
 Desenvolvedor em constante evolução, focado em criar soluções eficientes e visualmente atraentes.
